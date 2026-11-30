@@ -24,7 +24,7 @@ Diascope is written based on Java/JavaFX and so should run on any platform provi
 
 ## Building the application
 
-Have a recent JDK installed (currently JDK 17 to 26 to run `gradlew`), get the sources and run from the root directory:
+Have a recent JDK installed (currently JDK 17 to 27 to run `gradlew`), get the sources and run from the root directory:
 
     ./gradlew run
 

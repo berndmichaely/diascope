@@ -23,7 +23,7 @@ plugins {
 //apply plugin: 'extra-java-module-info'
 
 wrapper {
-	gradleVersion = '9.6.1'
+	gradleVersion = '9.9.3'
 }
 
 import de.bernd_michaely.common.semver.*
@@ -245,7 +245,7 @@ if (isReadingSvnRevision) {
 extraJavaModuleInfo {
 automaticModule('batik-all-1.17.jar', 'batik')	
 }
-*/
+ */
 
 dependencies {
 	implementation project (':lib-common-cli-parser')
@@ -404,8 +404,13 @@ application {
 
 jar {
 	javafx {
-		//	modules = [ 'javafx.base', 'javafx.graphics', 'javafx.controls', 'javafx.swing', 'javafx.web' ]
-		modules = [ 'javafx.base', 'javafx.graphics', 'javafx.controls' ]
+		modules = [
+			'javafx.base',
+			'javafx.graphics',
+			'javafx.controls',
+			//'javafx.swing',
+			//'javafx.web'
+		]
 	}
 	manifest {
 		attributes ( 'Main-Class' : "${application.mainModule.get()}/${application.mainClass.get()}" )
